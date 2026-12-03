@@ -364,46 +364,160 @@ footer .sns a{font-weight:500}
 </style>
 <style>
 .pv-note{background:#2b2b2b;color:#fff;font-size:12px;text-align:center;padding:8px 12px}
-.fv-lead{margin:0;display:inline-block;border:1px solid rgba(255,255,255,.55);border-radius:16px;padding:6px 14px;font-size:13px;font-weight:700;line-height:1.7;color:#fff;word-break:auto-phrase}
-.fv-q2{margin:18px 0 0;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(21px,6.1vw,29px);line-height:1.65;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.5)}
-.fv-q2 span{display:block;word-break:auto-phrase}
-.fv-sub{margin:18px 0 0;font-size:14.5px;line-height:1.95;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5);word-break:auto-phrase}
-.fv-bio{margin:10px 0 0;font-size:12px;line-height:1.7;color:rgba(255,255,255,.92);text-shadow:0 1px 8px rgba(0,0,0,.5);word-break:auto-phrase}
+/* FV */
+.x-fvlead{margin:0;display:inline-block;border:1px solid rgba(255,255,255,.55);border-radius:16px;padding:7px 13px;font-size:12.5px;font-weight:700;line-height:1.75;color:#fff}
+.x-fvq{margin:16px 0 0;font-family:"Noto Serif JP",serif;font-weight:900;color:#fff;line-height:1.6;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.x-fvq span{display:block}
+.x-fvq .s{font-size:clamp(17px,4.9vw,23px)}
+.x-fvq .l{font-size:clamp(21px,6.1vw,30px)}
+.x-fvq em{font-style:normal;background:var(--yellow);color:var(--ink);text-shadow:none;border-radius:5px;padding:0 .06em}
 .fv .cta{margin:22px 0 0;max-width:none}
-.rd .in{text-align:left}
-.rd p{margin:0 0 1.15em;line-height:2;word-break:auto-phrase;text-wrap:pretty}
-.rd h2.sec{text-align:left;margin-bottom:1.1em;font-size:clamp(20px,5.6vw,25px)}
-.rd .cta{margin:1.8em auto 0}
-.rd .note{font-size:12.5px !important;color:var(--mid) !important;line-height:1.8 !important}
-.vc{background:#fff;border:1px solid var(--tan);border-radius:16px;padding:18px 18px 8px;margin:0 0 18px;box-shadow:var(--shadow)}
-.rd.alt .vc{background:#fff}
-.vc-role{margin:0 !important;font-size:12.5px;font-weight:700;color:var(--oink);letter-spacing:.04em}
-.vc-name{margin:0 0 .8em !important;font-family:"Noto Serif JP",serif;font-weight:900;font-size:17px;color:var(--ink)}
-.vc-q{font-family:"Noto Serif JP",serif;font-weight:500;color:var(--ink);font-size:15.5px;line-height:1.95}
-.pts{list-style:none;padding:0;margin:0 0 1.4em;display:grid;gap:12px}
-.pts li{background:#fff;border:1px solid var(--tan);border-left:5px solid var(--orange);border-radius:12px;padding:14px 16px;line-height:1.9}
-.rd.alt .pts li{background:#fff}
-.pts li b{display:block;color:var(--ink);font-weight:700}
-.pts li span{display:block;margin-top:4px;font-size:14.5px;color:var(--mid)}
-.bq{margin:1.6em 0;padding:16px 18px;background:var(--osoft);border-left:5px solid var(--orange);border-radius:10px;font-family:"Noto Serif JP",serif;line-height:1.95;color:var(--ink);word-break:auto-phrase}
-.imgph{margin:1.4em 0;padding:34px 16px;border:2px dashed #d9b99b;border-radius:14px;text-align:center;color:var(--mid);font-size:13.5px;line-height:1.8;background:#fffaf4}
-.key{font-family:"Noto Serif JP",serif;font-weight:700;font-size:1.2em;line-height:1.85;text-align:center}
-.prof .prof-top{text-align:center;margin:0 0 20px}
-.prof .pic img{width:132px;height:132px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:4px solid var(--yellow)}
-.prof .role2{margin:0 !important;font-size:13px;font-weight:700;color:var(--oink);letter-spacing:.08em;text-align:center}
-.prof .name{margin:2px 0 8px !important;font-family:"Noto Serif JP",serif;font-weight:900;font-size:26px;color:var(--ink);text-align:center}
-.prof .role{margin:0 !important;font-size:14px;line-height:1.85;color:var(--mid);text-align:center}
-.stats{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stats li{background:#fff;border:1px solid var(--tan);border-radius:14px;padding:12px 10px;text-align:center;display:flex;flex-direction:column;gap:2px;justify-content:center}
-.s-l{font-size:11.5px;font-weight:700;color:var(--oink)}
-.s-n{font-family:"Noto Serif JP",serif;font-weight:900;font-size:15.5px;line-height:1.5;color:var(--ink)}
-.s-s{font-size:11.5px;color:var(--mid);line-height:1.6}
-.pf-h{margin:1.8em 0 .6em;font-family:"Noto Serif JP",serif;font-weight:700;font-size:16.5px;line-height:1.7;color:var(--ink);padding-bottom:6px;border-bottom:2px solid var(--yellow)}
-.pf-yr{margin:1.4em 0 .2em;font-family:"Noto Serif JP",serif;font-weight:900;font-size:15px;color:var(--oink)}
-.pf-b{font-weight:700;color:var(--ink);margin-bottom:.3em !important}
-.plain{margin:0 0 1.2em;padding-left:1.2em;line-height:1.95}
-.plain li{margin-bottom:.4em;word-break:auto-phrase}
-.rd .formbox{margin-top:0}
+/* 土台 */
+section.x{padding:64px 0;background:#fff}
+section.x.tight{padding:40px 0 46px}
+section.x.cream{background:var(--cream)}
+section.x.warm{background:linear-gradient(180deg,#fff1e6 0%,#fff 62%)}
+section.x.dark{background:#2b1d14;color:#fff}
+.x p,.x li,.x h2,.x h3,.x blockquote{text-wrap:wrap;letter-spacing:.02em}
+.x .cta{margin:34px auto 0}
+.x-h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(20px,5.6vw,26px);line-height:1.65;text-align:center;color:var(--ink);margin:0 0 34px}
+.x-h2::after{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--orange);margin:18px auto 0}
+.x .x-p{margin:0 0 1.4em;font-size:16px;line-height:2}
+.x .x-c{text-align:center}
+.x .x-b{font-weight:700;color:var(--ink)}
+.x .x-big{margin:30px 0;font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(18px,5.1vw,21px);line-height:1.9;text-align:center;color:var(--ink)}
+.x .x-big.x-sm{font-size:clamp(17px,4.75vw,20px)}
+.x .x-huge{margin:34px 0;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(22px,6.2vw,28px);line-height:1.75;text-align:center;color:var(--ink)}
+.x .x-turn{margin:38px 0;font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(20px,5.7vw,25px);line-height:1.8;text-align:center;color:var(--ink)}
+.x .x-punch{margin:30px 0 0;font-family:"Noto Serif JP",serif;font-weight:700;font-size:18px;line-height:1.9;text-align:center;color:var(--ink);background:#fff;border:1px solid var(--tan);border-radius:18px;padding:24px 16px;box-shadow:var(--shadow)}
+.x .x-punch + *{margin-top:28px}
+.x .x-n{font-family:"Noto Serif JP",serif;font-weight:900;font-size:1.45em;line-height:1.2;color:var(--odark)}
+.x .x-note{margin:6px 0 0;font-size:12.5px;line-height:1.8;color:var(--mid);text-align:left}
+/* 授業の概要 */
+.x-offer{background:#fff;border:2px solid var(--orange);border-radius:18px;padding:6px 16px 18px;box-shadow:var(--shadow)}
+.x-offer .x-offer-h{margin:20px 0;padding-bottom:18px;border-bottom:1px dashed var(--tan)}
+.x-offer .x-p{font-size:15.5px}
+.x .x-sign{margin:0;text-align:center;font-size:13.5px;font-weight:700;line-height:1.8;color:var(--oink)}
+.x.tight .cta{margin-top:24px}
+/* 箇条の部品 */
+.x ul,.x ol{list-style:none;margin:0 0 30px;padding:0}
+.x-card-t,.x-t{font-size:15.5px;line-height:1.9}
+.x-wish{display:grid;gap:12px}
+.x-wish li{position:relative;background:var(--osoft);border:1px solid #f3d2bb;border-radius:18px;padding:16px;text-align:center;font-size:15.5px;line-height:1.85;font-weight:700;color:var(--ink)}
+.x-want li{background:#fff;border:2px solid var(--orange);font-family:"Noto Serif JP",serif}
+.x-chk,.x-have{display:grid;gap:12px}
+.x-chk li,.x-have li{position:relative;background:#fff;border:1px solid var(--tan);border-radius:14px;padding:16px 14px 16px 54px;font-size:15.5px;line-height:1.85;box-shadow:0 2px 10px rgba(61,42,30,.06)}
+.x-chk li::before,.x-have li::before{content:"✓";position:absolute;left:13px;top:18px;width:29px;height:29px;border-radius:50%;background:var(--mid);color:#fff;font-weight:900;font-size:15px;line-height:29px;text-align:center}
+.x-have li{border:2px solid var(--orange);font-weight:700;color:var(--ink)}
+.x-have li::before{background:var(--orange)}
+.x .x-ask{margin-bottom:0}
+.x-numl{counter-reset:n;display:grid;gap:14px;margin-top:30px !important}
+.x-numl li{counter-increment:n;position:relative;background:#fff;border:1px solid var(--tan);border-radius:14px;padding:18px 14px 18px 54px;font-size:15.5px;line-height:1.85;box-shadow:var(--shadow)}
+.x-numl li::before{content:counter(n);position:absolute;left:12px;top:19px;width:31px;height:31px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Noto Serif JP",serif;font-weight:900;font-size:16px;line-height:31px;text-align:center}
+.x-flow li:not(:last-child){margin-bottom:12px}
+.x-flow li:not(:last-child)::after{content:"▼";position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);color:var(--orange);font-size:13px;line-height:1;z-index:1}
+.x-voices{display:grid;gap:14px}
+.x-voices li{position:relative;background:#fff;color:var(--ink);border-radius:20px 20px 20px 4px;padding:17px 16px;font-family:"Noto Serif JP",serif;font-weight:700;font-size:15.5px;line-height:1.9;text-align:center}
+.x-qs li{background:var(--cream);border:1px solid var(--tan)}
+.x-qs li:nth-child(even){border-radius:20px 20px 4px 20px}
+.x-vis{display:grid;gap:16px;margin-bottom:0 !important}
+.x-vis li{background:var(--cream);border-top:5px solid var(--orange);border-radius:0 0 16px 16px;padding:20px 12px;text-align:center;font-family:"Noto Serif JP",serif;font-weight:700;font-size:16px;line-height:2;color:var(--ink)}
+.x-chain{display:grid;gap:26px}
+.x-chain li{position:relative;background:#fff;border:2px solid var(--orange);border-radius:14px;padding:15px 12px;text-align:center;font-size:15.5px;line-height:1.85;color:var(--ink);font-weight:500}
+.x-chain li + li::before{content:"▼";position:absolute;left:50%;top:-23px;transform:translateX(-50%);color:var(--orange);font-size:14px;line-height:1.2}
+.x-who{display:grid;gap:10px}
+.x-who li{background:#fff;border:1px solid var(--tan);border-left:6px solid var(--orange);border-radius:10px;padding:15px 12px;text-align:center;font-weight:700;color:var(--ink);font-size:15.5px;line-height:1.85;box-shadow:var(--shadow)}
+.x .x-name{font-size:clamp(20px,5.6vw,25px)}
+.x .x-hero{color:var(--oink)}
+/* 囲み */
+.x-case{background:#fff;border-radius:16px;padding:20px 16px 4px;margin:30px 0}
+.x-case .x-card-t{color:var(--brown);margin:0 0 1.2em;text-align:left}
+.x-self{background:var(--cream);border:1px solid var(--tan);border-radius:16px;padding:20px 16px;margin:28px 0;text-align:center}
+.x.cream .x-self{background:#fff}
+.x-self p{margin:0}
+.x-self .x-boxt{font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;line-height:1.95;color:var(--ink)}
+.x-warn{background:#fff;border:1px solid var(--tan);border-radius:16px;padding:20px 16px;margin:30px 0;text-align:center}
+.x-warn p{margin:0}
+.x-dbox{background:#2b1d14;border-radius:20px;padding:28px 18px;margin:32px 0;text-align:center}
+.x-dbox .x-boxt{margin:0;font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;line-height:2.05;color:#fff}
+.x-dbox .x-boxt + .x-boxt{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.25)}
+.x-dbox .hl{background:var(--yellow);color:var(--ink);padding:0;border-radius:2px}
+.x-bq{margin:0;background:#2b1d14;color:#fff;border-radius:18px;padding:26px 16px 20px;font-family:"Noto Serif JP",serif;font-weight:700;font-size:15.5px;line-height:2.05;text-align:center}
+.x-bq cite{display:block;margin-top:14px;font-style:normal;font-weight:500;font-size:12.5px;color:#f6c9ad}
+/* 濃い帯 */
+.x.dark .x-h2,.x.dark .x-huge,.x.dark .x-big{color:#fff}
+.x.dark .x-p{color:#f3e9e1}
+.x.dark .x-card-t{font-size:15.5px}
+.x.dark .hl{background:var(--yellow);color:var(--ink);padding:0;border-radius:2px}
+.x.dark .x-punch .hl{background:var(--yellow)}
+/* 写真 */
+.x-ph{margin:0;background:#fff}
+.x-ph img{width:100%;height:auto}
+.x-ph figcaption{padding:9px 20px 14px;font-size:12.5px;line-height:1.7;color:var(--mid);max-width:960px;margin:0 auto}
+body > .x-ph{max-width:960px;margin:0 auto}
+.x-ph.in-sec{margin:32px 0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.x-ph.in-sec figcaption{padding:10px 14px 12px}
+.x-ph.wide{margin:30px calc(50% - 50vw) 30px}
+.x-ph.wide figcaption{background:#fff}
+.x-duo{max-width:960px;margin:0 auto}
+.x-duo > div{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.x-duo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.x-duo p{margin:0;padding:9px 20px 14px;font-size:12.5px;line-height:1.7;color:var(--mid)}
+/* 受講生の声 */
+.x-vc{background:#fff;border:1px solid var(--tan);border-radius:20px;padding:22px 18px 8px;margin:0 0 20px;box-shadow:var(--shadow)}
+.x-vc .voice-head{flex-direction:column;gap:10px;text-align:center}
+.x-vc .voice-photo{width:92px;height:92px;flex:0 0 92px;border:3px solid var(--tan)}
+.x-vc .voice-name{margin:0 0 4px !important}
+.x-vc .voice-role{font-size:12.5px !important;line-height:1.7 !important}
+.x .x-vc .x-q1{margin:0 0 1em;font-family:"Noto Serif JP",serif;font-weight:700;font-size:15.5px;line-height:2;color:var(--ink)}
+.x .x-vc .x-q2{margin:0 0 1em;font-size:15px;line-height:1.95}
+/* プロフィール */
+.x-prof{text-align:center;margin:0 0 22px}
+.x-prof .pic img{width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:4px solid #fff;box-shadow:var(--shadow)}
+.x-prof p{margin:0}
+.x-prof .r{font-size:13px;font-weight:700;color:var(--oink)}
+.x-prof .nm{margin:2px 0 8px;font-family:"Noto Serif JP",serif;font-weight:900;font-size:27px;color:var(--ink)}
+.x-prof .ro{font-size:13.5px;line-height:1.85;color:var(--mid)}
+.x ul.x-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.x-stats li{background:#fff;border:1px solid var(--tan);border-radius:14px;padding:14px 6px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px;box-shadow:var(--shadow)}
+.x-stats .l{font-size:11.5px;font-weight:700;color:var(--oink);line-height:1.6}
+.x-stats .n{font-family:"Noto Serif JP",serif;font-weight:900;font-size:17px;line-height:1.5;color:var(--ink)}
+.x-stats .s{font-size:11.5px;color:var(--mid);line-height:1.6}
+.x-h3{margin:46px 0 18px;font-family:"Noto Serif JP",serif;font-weight:900;font-size:17px;line-height:1.75;text-align:center;color:var(--ink)}
+.x-h3::after{content:"";display:block;width:32px;height:3px;background:var(--orange);margin:10px auto 0}
+.x .x-sub{margin:-8px 0 14px;font-size:13px;color:var(--mid)}
+.x-rec,.x-book{background:#fff;border:1px solid var(--tan);border-radius:14px;padding:16px;margin:0 0 12px;text-align:center}
+.x-rec p,.x-book p{margin:0}
+.x .x-rec .k,.x .x-book .k{display:inline-block;margin:0 0 8px;font-size:12px;font-weight:700;color:#fff;background:var(--oink);border-radius:999px;padding:1px 14px;line-height:1.8}
+.x-book{border:2px solid var(--orange)}
+.x-book .ttl{font-family:"Noto Serif JP",serif;font-weight:900;color:var(--ink);margin-bottom:6px}
+.x ol.x-years{display:grid;gap:12px;margin-bottom:0}
+.x-years li{background:#fff;border:1px solid var(--tan);border-left:5px solid var(--orange);border-radius:12px;padding:14px 14px 14px 14px}
+.x-years p{margin:0}
+.x-years .y{font-family:"Noto Serif JP",serif;font-weight:900;font-size:23px;line-height:1.4;color:var(--odark)}
+.x-years .x-t{font-size:15px;font-weight:700;color:var(--ink)}
+.x-years .x-s{margin-top:4px;font-size:14px;line-height:1.85;color:var(--mid)}
+.x ul.x-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:0}
+.x-chips li{background:#fff;border:1px solid var(--tan);border-radius:999px;padding:5px 13px;font-size:13px;line-height:1.7;color:var(--ink);text-align:center;max-width:100%}
+.x-chips li.etc{border:0;background:none;padding-left:2px;color:var(--mid)}
+.x-chips .sep{display:none}
+.x-goal{margin:48px 0 0;background:#fff;border-radius:18px;padding:22px 12px;text-align:center;box-shadow:var(--shadow)}
+.x-goal p{margin:0}
+.x .x-goal .x-huge{margin:8px 0 0;font-size:clamp(20px,5.6vw,26px)}
+/* 授業 */
+.x-days{background:var(--osoft);border:2px solid var(--orange);border-radius:18px;padding:20px 14px;margin:30px 0;text-align:center}
+.x-days p{margin:0;font-weight:700;font-size:17px;line-height:2;color:var(--ink)}
+.x ol.x-les{counter-reset:les;display:grid;gap:18px;margin-top:26px}
+.x-les li{counter-increment:les;background:#fff;border:1px solid var(--tan);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);text-align:center}
+.x-les li::before{content:counter(les);display:block;background:var(--orange);color:#fff;font-family:"Noto Serif JP",serif;font-weight:900;font-size:22px;line-height:46px}
+.x-les p{margin:0;padding:16px 14px}
+.x .x-les .ttl{font-family:"Noto Serif JP",serif;font-weight:900;color:var(--ink)}
+.x .x-les .ds{border-top:1px dashed var(--tan);font-size:15px;color:var(--mid)}
+/* 最後の帯 */
+section.x.band-photo.x-last{background:linear-gradient(rgba(36,26,20,.66),rgba(36,26,20,.8)),url(https://iobschool.github.io/organiclove/images/chickens.jpg) center/cover;color:#fff}
+.x-last .x-big{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.x-last .formbox{margin-top:34px;color:var(--ink)}
+.x-last .fineprint{text-align:left}
 </style>
 </head>
 <body>
@@ -412,226 +526,114 @@ footer .sns a{font-weight:500}
   <img class="fv-pic" id="fvp" src="https://iobschool.github.io/organiclove/images/pv/fv_oka.webp" alt="お客さまの話を聞いて、笑顔で答えるレムケなつこ" width="935" height="840" fetchpriority="high">
   <img class="fv-logo" src="https://iobschool.github.io/organiclove/images/logo_orange.png" alt="Institut für Organic Business">
   <div class="fv-in">
-    <p class="fv-lead">オーガニックのお店・教室・講師・コーチ・食品づくりなど、オーガニックを人に伝える仕事をしている方へ</p>
-    <h1 class="fv-q2"><span>もし、あなたが</span><span>オーガニックの本当の価値を</span><span>もっと多くの人に伝えたいと</span><span>思っているのなら。</span></h1>
-    <p class="fv-sub">私が合計約32分の授業を、5日間に分けてメールで無料でお届けします。<br>この授業では、オーガニックの定義・歴史・4つの原理・真価を学びます。お客さまや生徒さんにその良さを聞かれたときの土台となる知識です。</p>
-    <p class="fv-bio">ドイツの大学院で有機農業を学んだレムケなつこ</p>
+    <p class="x-fvlead">オーガニックのお店・教室・講師・コーチ・<br>食品づくりなど、オーガニックを人に伝える<br>仕事をしている方へ</p>
+    <h1 class="x-fvq"><span class="s">もし、あなたが</span><span class="l">オーガニックの<em>本当の価値</em>を</span><span class="l">もっと多くの人に伝えたいと</span><span class="s">思っているのなら。</span></h1>
     <a class="cta" href="#form" data-cta="fv">無料の授業動画を受け取る</a>
   </div>
 </header>
-<section class="rd">
+<section class="x cream tight">
   <div class="in">
-    <h2 class="sec">本当に価値のあることを伝えているのに、なぜ分かってもらえないんだろう。</h2>
-<p>あなたは、そんな思いを抱えていませんか？</p>
-<p>もっと多くの人にオーガニックを知ってもらいたい。</p>
-<p>みんなが健康で幸せに暮らせる社会をつくりたい。</p>
-<p>そのために、自分ができることを仕事にして、一生懸命伝えている。</p>
-<p>それなのに、どうして分かってもらえないんだろう。</p>
-<p>大切な人にこそ理解してほしいのに、大切な人ほど理解してくれない。</p>
-<p>お客さまにオーガニックについて聞かれても、根拠を持って答えられず、自分の感覚でしか話せない。</p>
-<p>SNSでオーガニックについて発信しようとしても、批判的なコメントがつくことがこわくて、言いたいことを控えてしまう。</p>
-<p>本当に価値のあることを伝えようとしているのに、思うように伝わらない。</p>
-<p>そんなことが重なって、疲れてしまっていませんか？</p>
+<div class="x-offer"><p class="x-big x-offer-h">私が合計<span class="x-n">約32分</span>の授業を、<br><span class="x-n">5日間</span>に分けてメールで<br>無料でお届けします。</p><p class="x-p x-c">この授業では、<br>オーガニックの定義・歴史・<br>4つの原理・真価を学びます。</p><p class="x-p x-c">お客さまや生徒さんに<br>その良さを聞かれたときの<br>土台となる知識です。</p><p class="x-lead x-sign">ドイツの大学院で有機農業を学んだ<br>レムケなつこ</p></div>
+<a class="cta" href="#form" data-cta="mid">無料の授業動画を受け取る</a>
   </div>
 </section>
-<section class="rd alt">
+<section class="x ">
   <div class="in">
-    <h2 class="sec">あなたには、すでにオーガニックを広めていく素質があります。</h2>
-<p>あなたには、自分が信じるオーガニックを広めていこうという覚悟があります。</p>
-<p>これまで学んできた知識もあります。</p>
-<p>そして、自分の仕事を通して人に伝え、周りの人を巻き込み、オーガニックを広めていく素質があります。</p>
-<p>それでも、なぜ思うように広がっていかないのでしょうか。</p>
+<h2 class="x-h2">本当に価値のあることを<br>伝えているのに、<br>なぜ分かって<br>もらえないんだろう。</h2><p class="x-p x-c">あなたは、<br>そんな思いを抱えていませんか？</p><ul class="x-wish"><li>もっと多くの人に<br>オーガニックを知ってもらいたい。</li><li>みんなが健康で幸せに暮らせる<br>社会をつくりたい。</li><li>そのために、自分ができることを<br>仕事にして、一生懸命伝えている。</li></ul><p class="x-turn">それなのに、<br>どうして<br><span class="hl">分かってもらえないんだろう。</span></p><ul class="x-chk"><li>大切な人にこそ<br>理解してほしいのに、<br>大切な人ほど理解してくれない。</li><li>お客さまにオーガニックについて<br>聞かれても、<br>根拠を持って答えられず、<br>自分の感覚でしか話せない。</li><li>SNSでオーガニックについて<br>発信しようとしても、<br>批判的なコメントがつくことが<br>こわくて、<br>言いたいことを控えてしまう。</li></ul><p class="x-p x-c x-b">本当に価値のあることを<br>伝えようとしているのに、<br>思うように伝わらない。</p><p class="x-punch">そんなことが重なって、<br>疲れてしまっていませんか？</p>
   </div>
 </section>
-<section class="rd">
+<figure class="x-ph "><img src="https://iobschool.github.io/organiclove/images/pv/band_hokkaido2026.webp" alt="北海道の広い草地に集まった、大勢の参加者の集合写真" width="900" height="593" loading="lazy" decoding="async"><figcaption>信濃屋との視察ツアー共催（2026）</figcaption></figure>
+<section class="x cream">
   <div class="in">
-    <h2 class="sec">なぜ、これだけ思いを持って伝えているのに、広がっていかないのか。</h2>
-<p>私たちが向き合っているものが、あまりにも大きいからです。</p>
-<p>すでに社会に広まっている常識や、オーガニックに対する誤った知識、思い込みが、社会の中に強く根づいています。</p>
-<p>例えば、オーガニック給食を広めたいと思って自治体の方に話をしても、根拠や事例を示せなければ、なかなか話を聞いてもらえない。</p>
-<p>オーガニック給食は高くて実現できない、という認識があれば、そこから話を進めることも難しくなります。</p>
-<p>また、オーガニックは、発信する人に批判の声が向けられやすい分野だと、私は感じています。</p>
-<p>自信を持って伝えたいのに、自信が持てない。</p>
-<p>伝えたいことがあるのに、反対の意見を向けられることに不安を感じる。</p>
-<p>それだけ大きなものに、私たちは向き合っているのです。</p>
-<p>中途半端な覚悟や知識では、すでに社会に根づいている常識や思い込みに押し返されてしまいます。</p>
-<p>だからこそ、私たちには、それらに立ち向かうための準備が必要なのです。</p>
+<h2 class="x-h2">あなたには、すでに<br>オーガニックを<br>広めていく素質があります。</h2><ul class="x-have"><li>あなたには、<br>自分が信じるオーガニックを<br>広めていこうという<br>覚悟があります。</li><li>これまで学んできた<br>知識もあります。</li><li>そして、自分の仕事を通して<br>人に伝え、周りの人を巻き込み、<br>オーガニックを広めていく<br><span class="hl">素質があります。</span></li></ul><p class="x-turn x-ask">それでも、<br>なぜ思うように広がって<br>いかないのでしょうか。</p>
   </div>
 </section>
-<section class="rd alt">
+<div class="x-duo"><div><img src="https://iobschool.github.io/organiclove/images/pv/edu_am_day2.webp" alt="講座で、並んで話に耳を傾ける受講生たち" width="900" height="600" loading="lazy" decoding="async"><img src="https://iobschool.github.io/organiclove/images/pv/edu_am_voice.webp" alt="窓の光が入る教室で、笑顔で話を聞く受講生たち" width="900" height="600" loading="lazy" decoding="async"></div><p>事業者のための長野オーガニック合宿（2018）</p></div>
+<section class="x dark dk">
   <div class="in">
-    <h2 class="sec">必要なのは、知識だけではありません。</h2>
-<p>私たちに必要なのは、オーガニックを伝える人としてのあり方、マインド、そして覚悟です。</p>
-<p>それだけではありません。仲間、そしてコミュニティ、学び続けられる環境も必要です。</p>
-<p>自分は何を信じ、何を大切にし、どんな社会をつくりたいのか。</p>
-<p>その考えを自分の中にしっかりと持ち、外に向かって伝えていく覚悟です。</p>
-<p>そして、知識や根拠、データは、そのための武器になります。</p>
-<p>自分が伝えたいことを支えるエビデンスを持つこと。</p>
-<p>実際の事例を知ること。</p>
-<p>反対の意見を持つ人を前にしても、根拠を示しながら自分の考えを伝えられるように、話の組み立て方と立ち振る舞いを身につけること。</p>
-<p>私は、オーガニックについての知識と、伝える人自身のあり方、そして、同じ志を持つ仲間とともに学び続けられる環境が必要だと考えています。</p>
-<p>知識を持つことがゴールなのではありません。</p>
-<p>その知識を武器にして、自分が信じるオーガニックの世界を広げていくことが、私たちの目指すところです。</p>
-<p>本当に、学ぶことで自分の言葉や周りの人との関係は変わっていくのでしょうか。</p>
-<p>IOBで学んだ受講生の方々は、ご自身の変化をこのように振り返っています。</p>
-<div class="vc"><p class="vc-role">オーガニックスーパー運営</p><p class="vc-name">受講生Aさん</p><p class="vc-q">「お客様から『オーガニックって何ですか？』と尋ねられるたびに、自信を持って答えることができず、自分の無知さに直面しました。」</p><p class="vc-q">「IOBで学んだ、エビデンスに基づくオーガニックの知識は、食の専門家として、オーガニック商品を扱う経営者としてブレない『軸』となり、自信を与えてくれました。その学びを伝え続けた結果、私のインスタフォロワー数は4倍に成長。『オーガニックを正しく広めたい』と願う仲間たちとともに活動しながら、店舗も拡大し、ビジネスは順調に成長しています。（個人の感想です）」</p></div>
-<div class="vc"><p class="vc-role">農業</p><p class="vc-name">受講生Tさん</p><p class="vc-q">「家族に『なんで自然農という選択をしたの？なんで肥料とか農薬を使わないの？』と聞かれたとき、単純にそうしたいから、ということでしか説明ができませんでした。」</p><p class="vc-q">「前までは、理解してくれないし、聞く耳も持たないというレベルでした。そんな人たちが、僕の活動を聞ける時間があれば『聞きに行くわ』と言ってくれた。すごい成果だなと思っています。」</p></div>
-<div class="vc"><p class="vc-role">美容室オーナー</p><p class="vc-name">受講生Sさん</p><p class="vc-q">「従業員時代はこの想いが理解されず、日々孤独を感じていました。」</p><p class="vc-q">「IOBでの学びは、私の信念を確固たるものにし、自信を持って発信する力を与えてくれました。その結果、多くの方から支持を得ることができ、IOBのスクール生の方たちがたくさん来店してくれるようになったり、『ずっと、こんなサロンを探していた』と涙するお客様の姿を見たりしたときには、努力が報われたと感じました。」</p></div>
-<p class="note">※IOBで学んだ受講生個人の経験であり、無料授業一本による成果を示すものではありません。</p>
+<h2 class="x-h2">なぜ、これだけ思いを<br>持って伝えているのに、<br>広がっていかないのか。</h2><p class="x-huge">私たちが<br>向き合っているものが、<br><span class="hl">あまりにも大きい</span>からです。</p><p class="x-p x-c">すでに社会に広まっている常識や、<br>オーガニックに対する<br>誤った知識、思い込みが、<br>社会の中に強く根づいています。</p><div class="x-case"><p class="x-card-t">例えば、<br>オーガニック給食を広めたいと思って<br>自治体の方に話をしても、<br>根拠や事例を示せなければ、<br>なかなか話を聞いてもらえない。</p><p class="x-card-t">オーガニック給食は高くて<br>実現できない、という認識があれば、<br>そこから話を進めることも<br>難しくなります。</p></div><p class="x-p x-c">また、オーガニックは、<br>発信する人に批判の声が<br>向けられやすい分野だと、<br>私は感じています。</p><ul class="x-voices"><li>自信を持って伝えたいのに、<br>自信が持てない。</li><li>伝えたいことがあるのに、<br>反対の意見を向けられることに<br>不安を感じる。</li></ul><p class="x-big">それだけ大きなものに、<br>私たちは向き合っているのです。</p><p class="x-p x-c">中途半端な覚悟や知識では、<br>すでに社会に根づいている<br>常識や思い込みに<br>押し返されてしまいます。</p><p class="x-punch">だからこそ、私たちには、<br>それらに立ち向かうための<br><span class="hl">準備が必要</span>なのです。</p>
   </div>
 </section>
-<section class="rd">
+<figure class="x-ph "><img src="https://iobschool.github.io/organiclove/images/pv/p_hakodate2025_group.webp" alt="会場いっぱいに並んで笑顔で写る、オーガニックを学ぶ人たちの集合写真" width="900" height="599" loading="lazy" decoding="async"><figcaption>函館オーガニックイベント（2025）</figcaption></figure>
+<section class="x ">
   <div class="in">
-    <h2 class="sec">もし、あなたが絶対的な自信を持って、オーガニックを伝えられるようになったら。</h2>
-<p>少し、想像してみてください。</p>
-<p>オーガニックについて否定されそうになった瞬間、こわくなって言葉をのみ込むのではなく、「来たぞ」と思って、思わずニヤッとしてしまう自分を。</p>
-<p>反対の意見を持つ人を前にしても、慌てることなく、根拠を示しながら自分の考えを話せる自分を。</p>
-<p>絶対的な自信を持って、かっこよく立ち向かい、自分が正しいと信じる世界観を広げていく自分を。</p>
-<p>そして、あなたがお客さまにオーガニックを教えることで、お客さまとの関係まで変わっていくとしたら、どうでしょうか。</p>
-<p>あなたのお店に来たお客さまが、あなたからオーガニックを学ぶ。</p>
-<p>そのお客さまが、オーガニックを選ぶ意味を知り、オーガニックのファンになる。</p>
-<p>そして、学んだことを家族や友人にも伝えてくれる。</p>
-<p>その話を聞いた人が、あなたのお店に足を運んでくれる。</p>
-<p>何度も通ってくださるお客さまが増え、あなたの活動を応援してくださる方が現れる。</p>
-<p>中には、「私もここで働きたい」「私も何かできることをしたい」と言ってくださる方も現れるかもしれません。</p>
-<p>私は、そんなふうにオーガニックを広げていける人を増やしたいのです。</p>
+<h2 class="x-h2">必要なのは、<br>知識だけではありません。</h2><p class="x-big">私たちに必要なのは、<br>オーガニックを伝える人としての<br><span class="hl">あり方、マインド、</span><br><span class="hl">そして覚悟</span>です。</p><p class="x-p x-c">それだけではありません。<br>仲間、そしてコミュニティ、<br>学び続けられる環境も必要です。</p><div class="x-self"><p class="x-boxt">自分は何を信じ、<br>何を大切にし、<br>どんな社会をつくりたいのか。</p></div><p class="x-p x-c">その考えを自分の中にしっかりと持ち、<br>外に向かって伝えていく覚悟です。</p><p class="x-punch">そして、知識や根拠、データは、<br>そのための<b>武器</b>になります。</p><ul class="x-numl"><li>自分が伝えたいことを支える<br>エビデンスを持つこと。</li><li>実際の事例を知ること。</li><li>反対の意見を持つ人を<br>前にしても、<br>根拠を示しながら<br>自分の考えを伝えられるように、<br>話の組み立て方と<br>立ち振る舞いを身につけること。</li></ul><figure class="x-ph in-sec"><img src="https://iobschool.github.io/organiclove/images/pv/edu_workshop.webp" alt="講師を囲んで、受講生がワークショップに参加している様子" width="1000" height="750" loading="lazy" decoding="async"><figcaption>本場ドイツ自然療法士から学ぶオーガニックコスメ（2018）</figcaption></figure>
+<p class="x-p x-c">私は、オーガニックについての知識と、<br>伝える人自身のあり方、そして、<br>同じ志を持つ仲間とともに<br>学び続けられる環境が<br>必要だと考えています。</p><div class="x-dbox dk"><p class="x-boxt">知識を持つことが<br>ゴールなのではありません。</p><p class="x-boxt">その知識を武器にして、<br>自分が信じるオーガニックの世界を<br>広げていくことが、<br>私たちの<span class="hl">目指すところ</span>です。</p></div>
   </div>
 </section>
-<section class="rd alt">
+<section class="x cream">
   <div class="in">
-    <h2 class="sec">なぜ、お客さまに教えることが大切なのか。</h2>
-<p>私は、オーガニックを仕事にする人が自ら学ぶことと、お客さまに教えることを、とても大切にしています。</p>
-<p>お客さまにオーガニックを教えることができていなければ、お客さまは、その商品を選ぶ意味を十分に理解することができません。</p>
-<p>あなたがなぜその商品を届けているのかも、あなたがどんな社会をつくりたいと思っているのかも、伝わりません。</p>
-<p>そのままでは、商品を購入してくださる理由も、もう一度あなたから購入したいと思ってくださる理由も、あなたの活動を応援してくださる理由も、育ちにくいと私は考えています。</p>
-<p>まず、あなた自身が学ぶ。</p>
-<p>そして、お客さまがあなたから学ぶ。</p>
-<p>オーガニックを選ぶ意味を理解したお客さまが、あなたの活動を応援し、同じ思いを持つ仲間になっていく。</p>
-<p>オーガニックショップでも、教室でも、食品づくりでも、人にオーガニックを届ける仕事であれば、このような関係を育てていくことができると私は考えています。</p>
-<p>実際に、受講生からはこんな声も届いています。</p>
-<div class="vc"><p class="vc-role">オーガニックショップ経営</p><p class="vc-name">受講生Kさん</p><p class="vc-q">「お話を聞いてくれた経営者さんたちが『自分たちも力になりたい』と、たくさん入会してくれて、その後は畑の作業にも来てくださる。そんな活動の輪が広がりました。」</p><p class="vc-q">「勇気を持って一歩を踏み出して分かったことは、ちゃんと伝えれば、こんなに理解者が増えるんだということでした。」</p></div>
-<div class="vc"><p class="vc-role">オーガニックショップオーナー</p><p class="vc-name">受講生Mさん</p><p class="vc-q">「講座をやっていると話すだけで、そんな声（『お店の協力をしたい』『私も何かできることで協力したい』）をいただけるようになりました。リピーターの方が、最近増えてくださっています。」</p></div>
-<p class="note">※受講生個人の経験です。</p>
+<p class="x-huge">本当に、学ぶことで<br>自分の言葉や<br>周りの人との関係は<br>変わっていくのでしょうか。</p><p class="x-p x-c">IOBで学んだ受講生の方々は、<br>ご自身の変化を<br>このように振り返っています。</p><figure class="x-ph in-sec"><img src="https://iobschool.github.io/organiclove/images/tour-toast.jpg" alt="ドイツのビオホテルで受講生と乾杯" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>ドイツ・ビオホテル「タナホフ」ツアーでの受講生のみなさん（2026）</figcaption></figure>
+<div class="x-vc"><div class="voice-head"><img class="voice-photo" src="https://iobschool.github.io/organiclove/images/voice_kawada.jpg" alt="川田むつみさん"><div><p class="voice-name">川田むつみさん</p><p class="voice-role"><span class="nw">オーガニックスーパー</span><span class="nw">「クランデール」</span><span class="nw">「ココシーズンズ」運営</span>（千葉県松戸市）</p></div></div><p class="x-q1">「お客様から<br>『オーガニックって何ですか？』と<br>尋ねられるたびに、<br>自信を持って答えることができず、<br>自分の無知さに直面しました。」</p><p class="x-q2">「IOBで学んだ、<br>エビデンスに基づく<br>オーガニックの知識は、<br>食の専門家として、<br>オーガニック商品を扱う経営者として<br><span class="hl">ブレない『軸』</span>となり、<br>自信を与えてくれました。</p><p class="x-q2">その学びを伝え続けた結果、<br>私のインスタフォロワー数は<br>4倍に成長。</p><p class="x-q2">『オーガニックを正しく広めたい』と<br>願う仲間たちとともに活動しながら、<br>店舗も拡大し、<br>ビジネスは順調に成長しています。<br>（個人の感想です）」</p></div>
+<div class="x-vc"><div class="voice-head"><span class="voice-photo voice-ph" aria-hidden="true">田</span><div><p class="voice-name">田中優介さん</p><p class="voice-role">農業法人を立ち上げ中（淡路島）</p></div></div><p class="x-q1">「家族に<br>『なんで自然農という選択をしたの？<br>なんで肥料とか農薬を使わないの？』<br>と聞かれたとき、<br>単純にそうしたいから、<br>ということでしか<br>説明ができませんでした。」</p><p class="x-q2">「前までは、<br>理解してくれないし、<br>聞く耳も持たないという<br>レベルでした。</p><p class="x-q2">そんな人たちが、<br>僕の活動を聞ける時間があれば<br><span class="hl">『聞きに行くわ』</span>と言ってくれた。<br>すごい成果だなと思っています。」</p></div>
+<div class="x-vc"><div class="voice-head"><img class="voice-photo" src="https://iobschool.github.io/organiclove/images/voice_saruta.jpg" alt="猿田一生さん"><div><p class="voice-name">猿田一生さん</p><p class="voice-role">美容室オーナー／THE ORIENTAL JOURNEY（千葉県柏市<span class="nw">）代</span>表<br>一般社団法人 日本サステナブルサロン協会 代表理事</p></div></div><p class="x-q1">「従業員時代は<br>この想いが理解されず、<br>日々孤独を感じていました。」</p><p class="x-q2">「IOBでの学びは、<br>私の信念を確固たるものにし、<br><span class="hl">自信を持って発信する力</span>を<br>与えてくれました。</p><p class="x-q2">その結果、<br>多くの方から支持を得ることができ、<br>IOBのスクール生の方たちが<br>たくさん来店してくれるように<br>なったり、</p><p class="x-q2">『ずっと、こんなサロンを<br>探していた』と涙するお客様の<br>姿を見たりしたときには、<br>努力が報われたと感じました。」</p></div>
+<p class="x-note">※IOBで学んだ受講生個人の経験であり、<br>無料授業一本による成果を示すものではありません。</p><a class="cta" href="#form" data-cta="mid-voice">無料の授業動画を受け取る</a>
   </div>
 </section>
-<section class="rd">
+<section class="x ">
   <div class="in">
-    <h2 class="sec">あなたにも、オーガニック伝道師になってほしい。</h2>
-<p>自分自身の使命を持ち、オーガニックを広めていく人。<br>そんな「オーガニック伝道師」になりませんか。</p>
-<p>講師として人に教える人も、お店でお客さまにオーガニックを伝える人も、自分の仕事を通してオーガニックの価値を広めていく人も。</p>
-<p>誰かがオーガニックを広めてくれるのを待つのではなく、自分自身が、その役割を担っていく。</p>
-<p>あなたも社会を変えるヒーローとなって、旗を持って先頭に立ち、みんなを本質的な世界へ導いていきませんか？</p>
-<div class="imgph">（画像掲載予定：発信者の顔で、旗を持って白馬に乗り、人々を導くジャンヌ・ダルク風のイラスト）</div>
-<blockquote class="bq">剣と旗のどちらが好きかと尋ねられ、彼女は旗のほうが40倍も好きだと答えた。<br>―― ジャンヌ・ダルクの裁判記録より</blockquote>
+<h2 class="x-h2">もし、あなたが<br>絶対的な自信を持って、<br>オーガニックを<br>伝えられるようになったら。</h2><p class="x-p x-c x-b">少し、想像してみてください。</p><ul class="x-vis"><li>オーガニックについて<br>否定されそうになった瞬間、<br>こわくなって言葉を<br>のみ込むのではなく、<br><span class="hl">「来たぞ」と思って、</span><br><span class="hl">思わずニヤッと</span>してしまう自分を。</li><li>反対の意見を持つ人を前にしても、<br>慌てることなく、<br>根拠を示しながら<br>自分の考えを話せる自分を。</li><li>絶対的な自信を持って、<br>かっこよく立ち向かい、<br>自分が正しいと信じる世界観を<br>広げていく自分を。</li></ul>
   </div>
 </section>
-<section class="rd alt">
+<div class="pv pv-a-wrap pv-dark"><p class="pv-label">講演・講座の様子</p><div class="pv-a" tabindex="0" role="group" aria-label="写真（横にスクロールできます）"><figure><img src="https://iobschool.github.io/organiclove/images/pv/nara_2660.webp" alt="奈良サミットの舞台でしゃがんで、客席に向かって話すレムケなつこ" width="900" height="600" loading="lazy" decoding="async"></figure><figure><img src="https://iobschool.github.io/organiclove/images/pv/oka_279.webp" alt="スクリーンの前に立って講演するレムケなつこ（愛知講演会）" width="1000" height="750" loading="lazy" decoding="async"></figure><figure><img src="https://iobschool.github.io/organiclove/images/pv/edu_stage_up.webp" alt="マイクを持って、笑顔で話すレムケなつこ" width="900" height="675" loading="lazy" decoding="async"></figure><figure><img src="https://iobschool.github.io/organiclove/images/pv/oka_193.webp" alt="「なぜ今、オーガニックなのか」の講演会で、壇上に立つレムケなつこ" width="1000" height="750" loading="lazy" decoding="async"></figure></div><p class="pv-cap">奈良給食サミット（2024）／愛知講演会（2026）</p></div>
+<section class="x ">
   <div class="in">
-    <h2 class="sec">覚悟を持って、オーガニックを広げていきたい方へ。</h2>
-<p>私が一緒にオーガニックを広めていきたいのは、覚悟を持った本気の人です。</p>
-<p>知識だけでなく、マインドやあり方も含めて学びきり、その学びを自分の中に吸収し、自分自身でオーガニックを広めていくところまでやりたいと本気で願っている人です。</p>
-<p>オーガニックを広げたい。<br>オーガニック教育に関わりたい。<br>オーガニックで未来世代を守り抜きたい。<br>オーガニックというツールで社会を変えていきたい。<br>そんな思いを持つ方々が私のコミュニティにはいます。</p>
-<p>それを一人でやっていくのは、大変なことです。<br>でも、仲間ならここにいます。私と同じように、オーガニックを広げていこうと活動している人たちです。</p>
-<p>ともに支え合って、一緒に社会を変えていこう。<br>そう思える環境がここにあります。</p>
+<p class="x-big">そして、あなたがお客さまに<br>オーガニックを教えることで、<br>お客さまとの関係まで<br>変わっていくとしたら、<br>どうでしょうか。</p><ul class="x-chain"><li>あなたのお店に来たお客さまが、<br>あなたからオーガニックを学ぶ。</li><li>そのお客さまが、<br>オーガニックを選ぶ意味を知り、<br>オーガニックのファンになる。</li><li>そして、学んだことを<br>家族や友人にも伝えてくれる。</li><li>その話を聞いた人が、<br>あなたのお店に足を運んでくれる。</li><li>何度も通ってくださる<br>お客さまが増え、<br>あなたの活動を<br>応援してくださる方が現れる。</li><li>中には、<br>「私もここで働きたい」<br>「私も何かできることをしたい」と<br>言ってくださる方も<br>現れるかもしれません。</li></ul><p class="x-punch">私は、そんなふうに<br><span class="hl">オーガニックを広げていける人</span>を<br>増やしたいのです。</p>
   </div>
 </section>
-<section class="rd">
+<figure class="x-ph "><img src="https://iobschool.github.io/organiclove/images/pv/edu_barnclass.webp" alt="木の広間で、スライドを映して講義し、受講生が床に座って聞いている講座" width="1000" height="750" loading="lazy" decoding="async"><figcaption>ドイツビオホテルでの講座（2018）</figcaption></figure>
+<section class="x cream">
   <div class="in">
-    <h2 class="sec">なぜ、私はオーガニックを伝える人を育てたいのか。</h2>
-<p>私が大切にしているのは、オーガニックの知識だけでなく、その根底にある思想です。</p>
-<p>そして、その思想を広めていく人としてのマインドやあり方です。</p>
-<p>オーガニックについて学んできたことと、私自身が人に伝える中で養ってきたマインドやあり方。その両方を大切にしてきました。</p>
-<p>私は実際に、オーガニックについて否定されそうな場面に出会うと、「来た」と思ってニヤッとしてしまう側の人間です。</p>
-<p>私は、オーガニックについて根拠を持って語り、自分が正しいと信じる世界観を広げていくことができる人を、もっと増やしていきたいと思っています。</p>
-<p>私一人がオーガニックを伝え続けるだけではなく、あなた自身が、あなたの仕事を通してオーガニックを広げていく。</p>
-<p>そのための教育を、私は大切にしています。</p>
+<h2 class="x-h2">なぜ、お客さまに<br>教えることが大切なのか。</h2><p class="x-big x-sm">私は、オーガニックを<br>仕事にする人が<br>自ら学ぶことと、<br>お客さまに教えることを、<br><span class="hl">とても大切にしています。</span></p><p class="x-p x-c">お客さまにオーガニックを<br>教えることができていなければ、<br>お客さまは、その商品を選ぶ意味を<br>十分に理解することができません。</p><p class="x-p x-c">あなたがなぜ<br>その商品を届けているのかも、<br>あなたがどんな社会を<br>つくりたいと思っているのかも、<br>伝わりません。</p><div class="x-warn"><p class="x-card-t">そのままでは、<br>商品を購入してくださる理由も、<br>もう一度あなたから<br>購入したいと思ってくださる理由も、<br>あなたの活動を<br>応援してくださる理由も、<br><b>育ちにくいと私は考えています。</b></p></div><ul class="x-numl x-flow"><li><b>まず、あなた自身が学ぶ。</b></li><li><b>そして、</b><br><b>お客さまがあなたから学ぶ。</b></li><li>オーガニックを選ぶ意味を<br>理解したお客さまが、<br>あなたの活動を応援し、<br>同じ思いを持つ<br>仲間になっていく。</li></ul><p class="x-p x-c">オーガニックショップでも、<br>教室でも、食品づくりでも、<br>人にオーガニックを<br>届ける仕事であれば、<br>このような関係を育てていくことが<br>できると私は考えています。</p>
   </div>
 </section>
-<section class="rd alt prof">
+<section class="x ">
   <div class="in">
-    <h2 class="sec">講師プロフィール</h2>
-    <div class="prof-top">
-      <div class="pic"><img src="https://iobschool.github.io/organiclove/images/natsuko_square.jpg" alt="レムケなつこ"></div>
-      <p class="role2">オーガニック教育の専門家</p>
-      <p class="name">レムケなつこ</p>
-      <p class="role">ドイツ法人オーガニックビジネス研究所（IOB）代表<br>ドイツIOBオーガニックスクール創立者<br>ドイツ在住約17年</p>
-    </div>
-    <ul class="stats"><li><span class="s-l">IOBで学んだ受講者</span><span class="s-n">延べ1,900人以上</span></li><li><span class="s-l">Amazon Kindleランキング</span><span class="s-n">計13部門1位</span><span class="s-s">総合ランキング1位を含む</span></li><li><span class="s-l">ドイツの大学院</span><span class="s-n">有機農業専攻・修士号取得</span></li><li><span class="s-l">国際組織IFOAM</span><span class="s-n">日本人初の選抜</span><span class="s-s">リーダーシップ研修</span></li></ul>
-<p>なぜ、私はオーガニックを学ぶためにドイツへ渡ったのか。</p>
-<p>慶應義塾大学経済学部を卒業。</p>
-<p>20代で、ボリビアではJICA青年海外協力隊として、メキシコではJICA専門家として、途上国の生産者支援に携わりました。</p>
-<p>私の原点は、ボリビアで出稼ぎ労働者が搾取される現実を目の当たりにしたことです。</p>
-<p>日本に帰国してから、日本も途上国や新興国から多くの食べ物を安く購入していること、そして、私自身もその消費者の一人であることに気づきました。</p>
-<p>この社会の仕組みを、なんとかできないだろうか。</p>
-<p>そう思って学術論文を読み漁る中で出会ったのが、オーガニックという「仕組み」でした。</p>
-<p>オーガニックとは、どのような仕組みなのか。</p>
-<p>それを自分自身で確かめるために、私はドイツへ渡りました。</p>
-<h3 class="pf-h">ドイツで有機農業を学び、国際的なオーガニックの世界へ</h3>
-<p>2009年に渡独。ドイツ政府給付型奨学金（DAAD）を受け、ホーヘンハイム大学大学院で有機農業を専攻し、修士号を取得しました。</p>
-<p>その後、ドイツの食品研究所でオーガニック加工食品の研究開発にも携わりました。</p>
-<p>また、オーガニックセクターの国際組織 IFOAM – Organics International のリーダーシップ研修に、日本人として初めて選抜されました。</p>
-<h3 class="pf-h">オーガニックを伝える人を育てる教育活動</h3>
-<p>2017年から教育事業を展開。</p>
-<p>ドイツIOBオーガニックスクールでは、これまで延べ1,900人以上が学んでいます。</p>
-<ul class="plain"><li>企業研修： 大手オーガニックスーパー「Bio c&#x27; Bon（ビオセボン）」の年間従業員研修（300名以上）を担当（2026〜2027年）<br>・執筆活動： Forbes JAPAN公式コラムニスト</li></ul>
-<h3 class="pf-h">著書</h3>
-<h3 class="pf-h">『社会のために生きたいあなたへ　オーガニック入門書』</h3>
-<h3 class="pf-h">2024年刊行・電子書籍</h3>
-<p>Amazon Kindle総合ランキング1位を含む計13部門で1位を獲得。</p>
-<h3 class="pf-h">日本とドイツをつなぎ、オーガニックを広げる活動</h3>
-<p>教育事業に加え、日本とドイツをつなぐ活動や、オーガニックを社会に広げるための企画にも取り組んでいます。</p>
-<h3 class="pf-yr">2018年</h3>
-<p class="pf-b">日本の有機生産者とドイツ人バイヤーの商談会を主催</p>
-<p>農林水産省の助成を受けて実施。</p>
-<h3 class="pf-yr">2024年</h3>
-<p class="pf-b">オーガニック専門見本市「ビオファジャパン」を立ち上げ</p>
-<p>ドイツ発のオーガニック専門見本市の日本版となる第1回を、朝日新聞社との共催で、立ち上げから企画実施。</p>
-<h3 class="pf-yr">2026年</h3>
-<p class="pf-b">日本のオーガニックブランドとドイツの消費者をつなぐ市場調査イベントを主催</p>
-<h3 class="pf-yr">2026年</h3>
-<p class="pf-b">北海道オーガニックツアーを共催</p>
-<p>信濃屋との共催で実施。</p>
-<h3 class="pf-h">主なコラボレーション実績</h3>
-<h3 class="pf-h">省庁・団体・企業・著名人</h3>
-<p>農林水産省／WWFジャパン／朝日新聞社／株式会社エイチ・アイ・エス／JETROベルリン／四角大輔／吉川ひなの／ベッキー　など</p>
-<h3 class="pf-h">主な講演・登壇実績</h3>
-<h3 class="pf-h">見本市・省庁・大学・学校など</h3>
-<p>ビオファジャパン／環境省／コープ自然派／京都大学／慶應義塾大学／学校給食フォーラム／小学校・高校　など</p>
-<h3 class="pf-h">主なメディア取材実績</h3>
-<h3 class="pf-h">経済誌・女性誌・ウェブ媒体など</h3>
-<p>Forbes Japan／Women&#x27;s Health／ELLE／VOCE／ダイヤモンドオンライン／IFOAM本部　など</p>
-<h3 class="pf-h">主な企業研修実績</h3>
-<h3 class="pf-h">オーガニック関連などの企業</h3>
-<p>ビオセボン・ジャポン株式会社／ムソー株式会社／株式会社ココウェル／株式会社ヘルプ／アグリシステム株式会社／株式会社ビーバイイー（シンシアガーデン）／株式会社フラッグ（style table・Ethical&amp;SEA）など</p>
-<h3 class="pf-h">私が目指している社会</h3>
-<p class="key">「オーガニックが、あたりまえ。」な社会へ。</p>
+<p class="x-turn">実際に、受講生からは<br>こんな声も届いています。</p><div class="x-vc"><div class="voice-head"><img class="voice-photo" style="object-position:100% 40%" src="https://iobschool.github.io/organiclove/images/voice_uetsuru.webp" alt="上鶴恵子さん"><div><p class="voice-name">上鶴恵子さん</p><p class="voice-role">オーガニックショップSEN経営（山梨県富士川町）</p></div></div><p class="x-q1">「お話を聞いてくれた<br>経営者さんたちが<br>『自分たちも力になりたい』と、<br>たくさん入会してくれて、<br>その後は畑の作業にも<br>来てくださる。<br>そんな活動の輪が広がりました。」</p><p class="x-q2">「勇気を持って<br>一歩を踏み出して分かったことは、<br>ちゃんと伝えれば、<br>こんなに<span class="hl">理解者が増える</span>んだ<br>ということでした。」</p></div>
+<div class="x-vc"><div class="voice-head"><img class="voice-photo" style="object-position:100% 50%" src="https://iobschool.github.io/organiclove/images/voice_mori.webp" alt="森 奈央さん"><div><p class="voice-name">森 奈央さん</p><p class="voice-role"><span class="nw">森のオーガニックショップ</span><span class="nw">Bitteオーナー</span>（北海道七飯町）</p></div></div><p class="x-q1">「お店の協力をしたい」<br>「私も何かできることで<br>協力したい」——<br>講座をやっていると話すだけで、<br>そんな声をいただける<br>ようになりました。</p><p class="x-q2"><span class="hl">リピーターの方が、</span><br><span class="hl">最近増えてくださっています。</span></p></div>
+<p class="x-note">※受講生個人の経験です。</p><a class="cta" href="#form" data-cta="mid-voice2">無料の授業動画を受け取る</a>
   </div>
 </section>
-<section class="rd alt">
+<section class="x warm">
   <div class="in">
-    <h2 class="sec">その最初の武器を手に入れる、約32分の無料授業。</h2>
-<p>まず、あなた自身がオーガニックについて学ぶことから始めてみませんか。</p>
-<p>今回無料で公開するのは、私が運営するオーガニック専門家コースで、受講生が最初に学ぶ授業です。</p>
-<p>この授業は、5日間、毎日メールでお届けします。</p>
-<p>授業でお伝えするのは、次の4つです。</p>
-<ul class="pts"><li><b>人・動物・植物、すべての命を幸せにする仕組み ― オーガニックの定義</b><span>自分にとっての価値と、社会にとっての価値。2つの視点からオーガニックを捉えます。</span></li><li><b>約100年前、ヨーロッパで生まれたオーガニックの思想とミニ歴史</b><span>オーガニックはなぜ生まれ、どのように国際的な運動へと広がっていったのでしょうか。</span></li><li><b>世界のオーガニックを支える4つの原理 ― 健康・生態系・公正・配慮</b><span>国際組織IFOAMが定めた、世界で共有されているオーガニックの考え方を学びます。</span></li><li><b>自分のためだけではない、社会・地球・未来世代へとつながるオーガニックの真価</b><span>オーガニックを選び、広めていくことには、どのような社会的な意味があるのでしょうか。</span></li></ul>
-<p>オーガニックとは何か。</p>
-<p>オーガニックは何を大切にしているのか。</p>
-<p>オーガニックについてお客さまに聞かれたとき、何を拠りどころに答えればよいのか。</p>
-<p>これからあなたがオーガニックを伝えていくための、知識と根拠の土台を学ぶ授業です。</p>
-<p>オーガニックについて学び、その学びを自分の仕事に生かし、目の前のお客さまに届けていく。</p>
-<p>オーガニックを広めていく人としての、最初の一歩を踏み出してください。</p>
-  <a class="cta" href="#form" data-cta="last">無料の授業動画を受け取る</a>
+<h2 class="x-h2">あなたにも、<br>オーガニック伝道師に<br>なってほしい。</h2><p class="x-big">自分自身の使命を持ち、<br>オーガニックを広めていく人。</p><p class="x-turn x-name">そんな<span class="hl">「オーガニック伝道師」</span>に<br>なりませんか。</p><ul class="x-who"><li>講師として人に教える人も、</li><li>お店でお客さまに<br>オーガニックを伝える人も、</li><li>自分の仕事を通して<br>オーガニックの価値を<br>広めていく人も。</li></ul><p class="x-p x-c">誰かがオーガニックを<br>広めてくれるのを待つのではなく、<br>自分自身が、その役割を担っていく。</p><p class="x-turn x-hero">あなたも社会を変える<br>ヒーローとなって、<br>旗を持って先頭に立ち、<br>みんなを本質的な世界へ<br>導いていきませんか？</p><figure class="x-ph wide"><img src="https://iobschool.github.io/organiclove/images/tour_nagano.jpg" alt="2019年 長野で開催した事業者向けIOBオーガニック研修の参加者" width="1600" height="1066" loading="lazy" decoding="async"><figcaption>長野で開催した事業者向けIOBオーガニック研修（2019）</figcaption></figure>
+<blockquote class="x-bq">剣と旗のどちらが好きかと尋ねられ、<br>彼女は旗のほうが40倍も好きだと<br>答えた。<cite>―― ジャンヌ・ダルクの裁判記録より</cite></blockquote>
   </div>
 </section>
-<section id="form">
+<figure class="x-ph "><img src="https://iobschool.github.io/organiclove/images/pv/nara_2855.webp" alt="奈良サミットの会場。客席いっぱいの来場者が、笑顔でハートのポーズをしている" width="1400" height="933" loading="lazy" decoding="async"><figcaption>奈良給食サミットの会場（2024）</figcaption></figure>
+<section class="x cream">
   <div class="in">
-    <div class="formbox"><h2>無料の授業動画を受け取る</h2><form class="optin" novalidate>
+<h2 class="x-h2">覚悟を持って、<br>オーガニックを<br>広げていきたい方へ。</h2><p class="x-big x-sm">私が一緒に<br>オーガニックを広めていきたいのは、<br><span class="hl">覚悟を持った本気の人</span>です。</p><p class="x-p x-c">知識だけでなく、<br>マインドやあり方も含めて学びきり、<br>その学びを自分の中に吸収し、<br>自分自身でオーガニックを<br>広めていくところまでやりたいと<br>本気で願っている人です。</p><ul class="x-wish x-want"><li>オーガニックを広げたい。</li><li>オーガニック教育に関わりたい。</li><li>オーガニックで<br>未来世代を守り抜きたい。</li><li>オーガニックというツールで<br>社会を変えていきたい。</li></ul><p class="x-p x-c x-b">そんな思いを持つ方々が<br>私のコミュニティにはいます。</p><figure class="x-ph in-sec"><img src="https://iobschool.github.io/organiclove/images/kyoudou-meet.jpg" alt="共同学習会の様子" width="1279" height="822" loading="lazy" decoding="async"><figcaption>オーガニック専門家コース共同学習会の様子（2026）</figcaption></figure>
+<p class="x-p x-c">それを一人でやっていくのは、<br>大変なことです。</p><p class="x-turn">でも、<span class="hl">仲間ならここにいます。</span></p><p class="x-p x-c">私と同じように、<br>オーガニックを広げていこうと<br>活動している人たちです。</p><div class="x-dbox dk"><p class="x-boxt">ともに支え合って、<br>一緒に社会を変えていこう。</p><p class="x-boxt">そう思える環境が<br>ここにあります。</p></div><figure class="x-ph in-sec"><img src="https://iobschool.github.io/organiclove/images/pv/p_tour2026_group.webp" alt="ホテルの廊下で、笑顔で並ぶ2026年ツアーの参加者" width="900" height="675" loading="lazy" decoding="async"><figcaption>ドイツ・ビオホテル「タナホフ」ツアー参加者の集合写真（2026）</figcaption></figure>
+<a class="cta" href="#form" data-cta="mid-kakugo">無料の授業動画を受け取る</a>
+  </div>
+</section>
+<section class="x ">
+  <div class="in">
+<h2 class="x-h2">なぜ、私は<br>オーガニックを<br>伝える人を<br>育てたいのか。</h2><figure class="x-ph in-sec"><img src="https://iobschool.github.io/organiclove/images/talk_up.jpg" alt="講座で話すレムケなつこ" width="1010" height="760" loading="lazy" decoding="async"><figcaption>ムソー株式会社「ムスビガーデン」での従業員研修（2024）</figcaption></figure>
+<p class="x-big x-sm">私が大切にしているのは、<br>オーガニックの知識だけでなく、<br>その根底にある<b>思想</b>です。</p><p class="x-p x-c">そして、その思想を<br>広めていく人としての<br>マインドやあり方です。</p><p class="x-p x-c">オーガニックについて<br>学んできたことと、<br>私自身が人に伝える中で<br>養ってきたマインドやあり方。<br>その両方を大切にしてきました。</p><div class="x-dbox dk"><p class="x-boxt">私は実際に、<br>オーガニックについて<br>否定されそうな場面に出会うと、<br><span class="hl">「来た」と思って</span><br>ニヤッとしてしまう側の人間です。</p></div><p class="x-p x-c">私は、オーガニックについて<br>根拠を持って語り、<br>自分が正しいと信じる世界観を<br>広げていくことができる人を、<br>もっと増やしていきたいと<br>思っています。</p><p class="x-p x-c">私一人がオーガニックを<br>伝え続けるだけではなく、<br>あなた自身が、あなたの仕事を通して<br>オーガニックを広げていく。</p><p class="x-punch">そのための教育を、<br>私は大切にしています。</p>
+  </div>
+</section>
+<section class="x cream">
+  <div class="in">
+<h2 class="x-h2">講師プロフィール</h2><div class="x-prof"><div class="pic"><img src="https://iobschool.github.io/organiclove/images/natsuko_square.jpg" alt="レムケなつこ" width="420" height="420" loading="lazy"></div><p class="r">オーガニック教育の専門家</p><p class="nm">レムケなつこ</p><p class="ro">ドイツ法人オーガニックビジネス研究所<br>（IOB）代表<br>ドイツIOBオーガニックスクール創立者<br>ドイツ在住約17年</p></div><ul class="x-stats"><li><span class="l">IOBで学んだ受講者</span><span class="n">延べ<br>1,900人以上</span></li><li><span class="l">Amazon Kindle<br>ランキング</span><span class="n">計13部門<br>1位</span><span class="s">総合ランキング<br>1位を含む</span></li><li><span class="l">ドイツの大学院</span><span class="n">有機農業専攻・<br>修士号取得</span></li><li><span class="l">国際組織IFOAM</span><span class="n">日本人初の選抜</span><span class="s">リーダーシップ研修</span></li></ul><h3 class="x-h3">なぜ、私はオーガニックを<br>学ぶためにドイツへ渡ったのか。</h3><p class="x-p">慶應義塾大学経済学部を卒業。</p><p class="x-p">20代で、ボリビアでは<br>JICA青年海外協力隊として、<br>メキシコではJICA専門家として、<br>途上国の生産者支援に携わりました。</p><div class="x-self"><p class="x-card-t"><span class="hl">私の原点</span>は、ボリビアで<br>出稼ぎ労働者が搾取される現実を<br>目の当たりにしたことです。</p></div><p class="x-p">日本に帰国してから、<br>日本も途上国や新興国から<br>多くの食べ物を安く購入していること、<br>そして、私自身も<br>その消費者の一人であることに<br>気づきました。</p><p class="x-turn">この社会の仕組みを、<br>なんとかできないだろうか。</p><p class="x-p">そう思って学術論文を読み漁る中で<br>出会ったのが、<br>オーガニックという「仕組み」でした。</p><p class="x-p">オーガニックとは、<br>どのような仕組みなのか。</p><p class="x-p">それを自分自身で確かめるために、<br>私はドイツへ渡りました。</p><figure class="x-ph in-sec"><img src="https://iobschool.github.io/organiclove/images/cows.jpg" alt="" width="1000" height="750" loading="lazy" decoding="async"><figcaption>レムケなつこが暮らすドイツ・アルゴイ地方</figcaption></figure><h3 class="x-h3">ドイツで有機農業を学び、<br>国際的なオーガニックの世界へ</h3><p class="x-p">2009年に渡独。<br>ドイツ政府給付型奨学金<br>（DAAD）を受け、<br>ホーヘンハイム大学大学院で<br>有機農業を専攻し、<br>修士号を取得しました。</p><p class="x-p">その後、ドイツの食品研究所で<br>オーガニック加工食品の<br>研究開発にも携わりました。</p><p class="x-p">また、オーガニックセクターの国際組織<br>IFOAM – Organics International<br>のリーダーシップ研修に、<br>日本人として初めて選抜されました。</p><h3 class="x-h3">オーガニックを伝える人を<br>育てる教育活動</h3><p class="x-p">2017年から教育事業を展開。</p><p class="x-p">ドイツIOBオーガニックスクールでは、<br>これまで延べ1,900人以上が<br>学んでいます。</p><div class="x-rec"><p class="k">企業研修：</p><p class="x-card-t">大手オーガニックスーパー<br>「Bio c' Bon（ビオセボン）」の<br>年間従業員研修（300名以上）を担当<br>（2026〜2027年）</p></div><div class="x-rec"><p class="k">執筆活動：</p><p class="x-card-t">Forbes JAPAN公式コラムニスト</p></div><div class="x-book"><p class="k">著書</p><p class="x-card-t ttl">『社会のために生きたいあなたへ<br>オーガニック入門書』</p><p class="x-card-t">2024年刊行・電子書籍</p><p class="x-card-t">Amazon Kindle<br>総合ランキング1位を含む<br>計13部門で1位を獲得。</p></div><h3 class="x-h3">日本とドイツをつなぎ、<br>オーガニックを広げる活動</h3><p class="x-p">教育事業に加え、<br>日本とドイツをつなぐ活動や、<br>オーガニックを社会に広げるための<br>企画にも取り組んでいます。</p><ol class="x-years"><li><p class="y">2018年</p><p class="x-t">日本の有機生産者と<br>ドイツ人バイヤーの商談会を主催</p><p class="x-s">農林水産省の助成を受けて実施。</p></li><li><p class="y">2024年</p><p class="x-t">オーガニック専門見本市<br>「ビオファジャパン」を立ち上げ</p><p class="x-s">ドイツ発のオーガニック専門見本市の<br>日本版となる第1回を、<br>朝日新聞社との共催で、<br>立ち上げから企画実施。</p></li><li><p class="y">2026年</p><p class="x-t">日本のオーガニックブランドと<br>ドイツの消費者をつなぐ<br>市場調査イベントを主催</p></li><li><p class="y">2026年</p><p class="x-t">北海道オーガニックツアーを共催</p><p class="x-s">信濃屋との共催で実施。</p></li></ol><h3 class="x-h3">主なコラボレーション実績</h3><p class="x-p x-c x-sub">省庁・団体・企業・著名人</p><ul class="x-chips"><li>農林水産省<i class="sep">／</i></li><li>WWFジャパン<i class="sep">／</i></li><li>朝日新聞社<i class="sep">／</i></li><li>株式会社エイチ・アイ・エス<i class="sep">／</i></li><li>JETROベルリン<i class="sep">／</i></li><li>四角大輔<i class="sep">／</i></li><li>吉川ひなの<i class="sep">／</i></li><li>ベッキー</li><li class="etc">など</li></ul><h3 class="x-h3">主な講演・登壇実績</h3><p class="x-p x-c x-sub">見本市・省庁・大学・学校など</p><ul class="x-chips"><li>ビオファジャパン<i class="sep">／</i></li><li>環境省<i class="sep">／</i></li><li>コープ自然派<i class="sep">／</i></li><li>京都大学<i class="sep">／</i></li><li>慶應義塾大学<i class="sep">／</i></li><li>学校給食フォーラム<i class="sep">／</i></li><li>小学校・高校</li><li class="etc">など</li></ul><h3 class="x-h3">主なメディア取材実績</h3><p class="x-p x-c x-sub">経済誌・女性誌・ウェブ媒体など</p><ul class="x-chips"><li>Forbes Japan<i class="sep">／</i></li><li>Women's Health<i class="sep">／</i></li><li>ELLE<i class="sep">／</i></li><li>VOCE<i class="sep">／</i></li><li>ダイヤモンドオンライン<i class="sep">／</i></li><li>IFOAM本部</li><li class="etc">など</li></ul><h3 class="x-h3">主な企業研修実績</h3><p class="x-p x-c x-sub">オーガニック関連などの企業</p><ul class="x-chips"><li>ビオセボン・ジャポン株式会社<i class="sep">／</i></li><li>ムソー株式会社<i class="sep">／</i></li><li>株式会社ココウェル<i class="sep">／</i></li><li>株式会社ヘルプ<i class="sep">／</i></li><li>アグリシステム株式会社<i class="sep">／</i></li><li>株式会社ビーバイイー（シンシアガーデン）<i class="sep">／</i></li><li>株式会社フラッグ<br>（style table・Ethical&amp;SEA）</li><li class="etc">など</li></ul><div class="x-goal"><p class="x-p x-c">私が目指している社会</p><p class="x-huge">「オーガニックが、<br>あたりまえ。」な社会へ。</p></div>
+  </div>
+</section>
+<section class="x ">
+  <div class="in">
+<h2 class="x-h2">その最初の武器を<br>手に入れる、<br>約32分の無料授業。</h2><p class="x-p x-c">まず、あなた自身が<br>オーガニックについて学ぶことから<br>始めてみませんか。</p><p class="x-p x-c">今回無料で公開するのは、<br>私が運営する<br>オーガニック専門家コースで、<br>受講生が最初に学ぶ授業です。</p><div class="x-days"><p class="x-boxt">この授業は、<span class="x-n">5日間</span>、<br>毎日メールでお届けします。</p></div><p class="x-p x-c x-b">授業でお伝えするのは、次の4つです。</p><ol class="x-les"><li><p class="x-card-t ttl">人・動物・植物、<br>すべての命を幸せにする仕組み<br>― オーガニックの定義</p><p class="x-card-t ds">自分にとっての価値と、<br>社会にとっての価値。<br>2つの視点からオーガニックを<br>捉えます。</p></li><li><p class="x-card-t ttl">約100年前、ヨーロッパで生まれた<br>オーガニックの思想とミニ歴史</p><p class="x-card-t ds">オーガニックはなぜ生まれ、<br>どのように国際的な運動へと<br>広がっていったのでしょうか。</p></li><li><p class="x-card-t ttl">世界のオーガニックを支える<br>4つの原理<br>― 健康・生態系・公正・配慮</p><p class="x-card-t ds">国際組織IFOAMが定めた、<br>世界で共有されている<br>オーガニックの考え方を学びます。</p></li><li><p class="x-card-t ttl">自分のためだけではない、<br>社会・地球・未来世代へとつながる<br>オーガニックの真価</p><p class="x-card-t ds">オーガニックを選び、<br>広めていくことには、<br>どのような社会的な意味が<br>あるのでしょうか。</p></li></ol><ul class="x-voices x-qs"><li>オーガニックとは何か。</li><li>オーガニックは<br>何を大切にしているのか。</li><li>オーガニックについて<br>お客さまに聞かれたとき、<br>何を拠りどころに答えればよいのか。</li></ul><p class="x-punch">これからあなたが<br>オーガニックを<br>伝えていくための、<br><span class="hl">知識と根拠の土台</span>を<br>学ぶ授業です。</p>
+  </div>
+</section>
+<section class="x band-photo x-last">
+  <div class="in">
+    <p class="x-big">オーガニックについて学び、<br>その学びを自分の仕事に生かし、<br>目の前のお客さまに届けていく。</p>
+    <p class="x-big x-step">オーガニックを広めていく<br>人としての、<br>最初の一歩を踏み出してください。</p>
+    <div class="formbox" id="form"><h2>無料の授業動画を受け取る</h2><form class="optin" novalidate>
       <div class="field"><label for="name1">お名前</label><input type="text" id="name1" name="name" autocomplete="off"></div>
       <div class="field"><label for="email1">メールアドレス</label><input type="email" id="email1" name="email" autocomplete="off"></div>
-      <button class="btn" type="submit">無料の授業動画を受け取る</button>
+      <button class="btn" type="submit" data-cta="last">無料の授業動画を受け取る</button>
       <div class="err"></div>
-    </form><p class="fineprint">ご登録いただくと、IOBから5日間、毎日1通のメールで授業動画のご案内が届きます。授業の配信終了後も、IOBからメルマガやお知らせが届きます。メールが届かない場合は、迷惑メールフォルダをご確認ください。配信はいつでも解除できます。</p></div>
+    </form><p class="fineprint">ご登録いただくと、IOBから5日間、<br>毎日1通のメールで<br>授業動画のご案内が届きます。<br>授業の配信終了後も、IOBから<br>メルマガやお知らせが届きます。<br>メールが届かない場合は、<br>迷惑メールフォルダをご確認ください。<br>配信はいつでも解除できます。</p></div>
   </div>
 </section>
 <div class="sticky" id="sticky"><a class="btn" href="#form">無料の授業動画を受け取る</a></div>
@@ -672,7 +674,7 @@ Array.prototype.forEach.call(document.querySelectorAll('form.optin'),function(f)
 <script>
 /* 文節ごとに折り返す（語の途中で折れないように）。文字は変えない */
 (function(){
-  var sel = "section p, section h2, section h3 .tx, section h4, section blockquote, section summary, section .pt, section ul.qcards li, section .compare li, section .firstwin li, section .creds li, section .form-picks li, section .steps li, section .legend .lt";
+  var sel = "section.x p, section.x h2.x-h2, section.x h3, section.x blockquote, section.x ul:not(.x-chips):not(.x-stats) li";
   document.querySelectorAll(sel).forEach(function(el){
     if (el.closest("budoux-ja") || el.closest(".nobx") && !el.classList.contains("tx") || el.querySelector("img, form, input, details")) return;
     var w = document.createElement("budoux-ja");
