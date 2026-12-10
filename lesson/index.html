@@ -73,6 +73,11 @@ footer{padding:44px 0 56px;text-align:center;font-size:11.5px;color:var(--ink-fa
 footer img{width:104px;margin:0 auto 18px;opacity:.9}
 footer a{color:var(--ink-faint)}
 @media(min-width:700px){section{padding:72px 0}}
+
+.cta{display:block;max-width:420px;margin:28px auto 0;padding:17px 20px;background:var(--accent);color:#fff;
+  text-align:center;text-decoration:none;font-weight:700;border-radius:999px;line-height:1.6;font-size:15.5px}
+.cta-note{text-align:center;font-size:12.5px;color:var(--ink-faint);margin:10px 0 0;line-height:1.8}
+budoux-ja{display:inline;line-break:strict}
 </style>
 </head>
 <body>
@@ -117,7 +122,13 @@ footer a{color:var(--ink-faint)}
     </ul>
   </section>
 
-  
+  <section id="next">
+    <div class="closing">
+      <h2 class="sec">今日の学びを、あなたの仕事につなげる</h2>
+      <p>あなたがオーガニックの知識を仕事にどう活かしていきたいか、私と二人で作戦会議をしませんか？</p><p>あなたの考えがまだまとまっていなくても大丈夫です。</p><p>無料・60分・Zoomでお話ししましょう。</p>
+      <a class="cta" id="cta_lesson_next" href="../soudan/">作戦会議の日時を選ぶ</a>
+    </div>
+  </section>
 </div>
 
 <footer>
@@ -152,5 +163,16 @@ function loadVideo(i){
   document.querySelector('.player').scrollIntoView({behavior:'smooth', block:'center'});
 }
 </script>
+<script src="https://cdn.jsdelivr.net/npm/budoux@0.7.0/bundle/budoux-ja.min.js"></script>
+<script>
+document.querySelectorAll('#next h2,#next p').forEach(function(el){
+  if(!window.customElements||!customElements.get('budoux-ja'))return;
+  var w=document.createElement('budoux-ja');while(el.firstChild)w.appendChild(el.firstChild);el.appendChild(w);
+});
+</script>
+<script>
+if(location.search){document.getElementById('cta_lesson_next').href+=location.search;}
+</script>
+<script src="../track.js" data-page="lesson" defer></script>
 </body>
 </html>
