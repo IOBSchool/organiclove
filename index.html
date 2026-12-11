@@ -177,6 +177,8 @@ ul.qcards li::before{content:"✓";position:absolute;left:14px;top:16px;width:30
 .layers{display:grid;gap:10px;margin:0 0 22px}
 .layers > div{background:#fff;border:1px solid var(--tan);border-radius:14px;padding:16px;font-weight:700;font-size:15.5px;line-height:1.75;color:var(--ink)}
 .layers > div p{margin:0 !important;font:inherit !important;color:inherit !important}
+.layers .lt{display:block;margin:0 0 4px;font-size:13.5px;color:var(--orange);line-height:1.6}
+.layers > div:nth-child(1) .lt{color:#a68b73}
 .layers > div:nth-child(1){border-left:5px solid #a68b73}
 .layers > div:nth-child(2){border-left:5px solid var(--orange)}
 .pull{margin:30px 0;background:var(--ysoft);border:2px solid var(--yellow);border-radius:18px;padding:22px 18px 16px}
@@ -460,9 +462,9 @@ x-nw{white-space:nowrap}
     <div class="nh"><p>1つ目は、私自身がそうでした。</p></div>
     <p class="lead-b">商品の特徴やお客さまの得になることは話しても、なぜそれを届けているのか、その先にどんな社会をつくりたいのかは、<span class="hl">お客さまに話していませんでした。</span></p>
     <div class="chain">
-      <div><p>あなたが商品の特徴だけを伝えても、お客さまにはあなたが何を大切にしているのか伝わりにくくなります。</p></div>
-      <div><p>お客さまとの会話が<x-nw>「いい</x-nw>ものだけど、高いですね」で終わり、あなたの商品は<span class="hl">価格で比べられやすくなります。</span></p></div>
-      <div><p>あなたは、誰にどうなってほしいのか、どんな社会をつくりたいのかをお客さまに<span class="hl">伝えることが大切です。</span></p></div>
+      <div><p><span class="nw">「有機」</span><span class="nw">「無農薬」</span><span class="nw">「健康にいい」</span>。</p><p>こうした分かりやすい特徴だけで話すと、お客さまには商品の違いは伝わります。</p><p>ただ、なぜあなたがそれを選び、何を大切にしているのかまでは見えにくくなります。</p></div>
+      <div><p>すると、お客さまとの会話が「いいものなのは分かるけれど、高いですね<span class="nw">」で</span>終わり、あなたの商品は<span class="hl">価格で比べられやすくなります。</span></p></div>
+      <div><p>そこで必要になるのが、あなたがこの商品や活動を通して、どんな人にどうなってほしいのか。その先に、どんな社会をつくりたいのか。<span class="hl">そこまで含めて届けることです。</span></p></div>
     </div>
     <div class="big-card"><p>私にとってオーガニックは、<span class="nw"><x-nw>「何を</x-nw>買うか」と</span>同時に、<x-nw>「どう</x-nw>いう社会をつくりたいか<span class="nw">」と</span>いう問いでもあります。</p></div>
   </div>
@@ -505,7 +507,7 @@ x-nw{white-space:nowrap}
   <div class="col a"><p class="ct">自分へのメリットを中心に伝える</p>
     <ol><li><span class="nw"><x-nw>「あな</x-nw>たにとって得です」と</span>伝える</li><li>相手の物差しも<span class="nw"><x-nw>「得か</x-nw>どうか」に</span>なる</li><li>比べやすいのは、価格</li></ol>
     <p class="res"><span class="nw"><x-nw>「高い</x-nw>ですね」が</span>出やすくなる</p></div>
-  <div class="col b"><p class="ct">目指す社会も、あわせて伝える</p>
+  <div class="col b"><p class="ct">オーガニックビジネスを通して目指す社会も、あわせて伝える</p>
     <ol><li><x-nw>「こん</x-nw>な社会になってほしいから、これを選んでいる<span class="nw">」と</span>伝える</li><li>同じ方向を見ている人と、出会いやすくなる</li><li>選ぶ理由が、価格だけではなくなる</li></ol>
     <p class="res">価格以外の物差しで、受け取られる</p></div>
 </div>
@@ -523,7 +525,7 @@ x-nw{white-space:nowrap}
       <h2 class="sec">オーガニックを、社会や未来世代の目でも知ると、目指す社会を言葉にしやすくなる</h2>
     </div>
     <p>私が創立したドイツのオーガニックスクール<span class="nw"><x-nw>「IO</x-nw>B」で</span>は、オーガニックの価値を、二つの面から学びます。</p>
-    <div class="layers"><div><p>オーガニックが<x-nw>消費者</x-nw>や自分にもたらすメリットを学びます。</p></div><div><p>オーガニックが社会・地球・<x-nw>未来世代</x-nw>にもたらすメリットを学びます。</p></div></div>
+    <div class="layers"><div><p><span class="lt"><span class="nw">パーソナルベネフィット</span><wbr><span class="nw">（個人的利益）</span></span>オーガニックが<x-nw>消費者</x-nw>や自分にもたらすメリットを学びます。</p></div><div><p><span class="lt"><span class="nw">ソーシャルベネフィット</span><wbr><span class="nw">（社会的利益）</span></span>オーガニックが社会・地球・<x-nw>未来世代</x-nw>にもたらすメリットを学びます。</p></div></div>
     <div class="pull"><p class="pt"><x-nw>「オー</x-nw>ガニックは社会を変える仕組み、社会全体を<x-nw>幸せにする</x-nw>仕組み」</p><div class="pq"><img src="images/voice_yanagida.jpg" alt="柳田夕希さん"><span>柳田夕希さん<x-nw>（IO</x-nw>Bでの学びを振り返って）</span></div></div>
     <p>健康や安全という見方に、社会や未来世代という見方が加わると、お客さまに話せる言葉が増えていきます。</p>
     <p>知る範囲が広がると、<x-nw>「私は</x-nw>この商品を通して、どんな社会をつくりたいのか<span class="nw">」を</span>、自分の言葉で考えられるようになります。</p>
